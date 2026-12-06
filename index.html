@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colonia Conecta | Colonia España, San Miguel</title>
+<meta name="description" content="Plataforma digital de participación y desarrollo comunitario de la Colonia España, San Miguel, El Salvador.">
+<link rel="icon" type="image/png" href="assets/emblema.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&amp;family=Nunito+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}
+section{scroll-margin-top:76px}
+.chip{height:44px;padding:0 18px;border-radius:22px;border:1px solid #9FCFE0;background:#FFFFFF;color:#0B2E4F;font-weight:700;font-size:14px;cursor:pointer;font-family:inherit}
+.chip.on{background:#0B3D6B;border-color:#0B3D6B;color:#FFFFFF}
+.dest{height:44px;padding:0 16px;border-radius:10px;border:2px solid #9FCFE0;background:#FFFFFF;color:#0B2E4F;font-weight:700;font-size:14px;cursor:pointer;font-family:inherit}
+.dest.on{border-color:#247BA0;background:#247BA0;color:#FFFFFF}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(120px);background:#0B3D6B;color:#FFFFFF;padding:14px 22px;border-radius:14px;font-weight:700;font-family:'Nunito Sans',sans-serif;transition:transform .3s;z-index:20;max-width:90vw}
+#toast.show{transform:translateX(-50%) translateY(0)}
+body{margin:0;background:#FFFFFF}
+a{color:#247BA0}a:hover{color:#0B3D6B}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.h{font-family:'Nunito',sans-serif}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;align-items:center}
+@media (max-width:900px){.grid3,.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:minmax(0,1fr)}.navlinks{display:none !important}}
+@media (max-width:560px){.grid3,.grid4{grid-template-columns:minmax(0,1fr)}.hero-t{font-size:38px !important}}
+</style>
+</head>
+<body>
+<div style="font-family:'Nunito Sans',sans-serif;color:#0B2E4F;width:100%">
+
+<header style="position:sticky;top:0;z-index:5;background:rgba(255,255,255,0.96);border-bottom:1px solid #DCEFF5">
+<div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px">
+<a href="#inicio" style="display:flex;align-items:center;gap:10px;text-decoration:none">
+<img src="assets/emblema.png" alt="Emblema de Colonia Conecta" style="width:52px;height:52px;object-fit:contain;mix-blend-mode:multiply">
+<span class="h" style="font-size:22px;font-weight:900;color:#0B3D6B;letter-spacing:-0.3px">Colonia <span style="color:#247BA0">Conecta</span></span>
+</a>
+<nav class="navlinks" style="display:flex;gap:28px;font-weight:700;font-size:15px">
+<a href="#reporta" style="text-decoration:none;color:#0B2E4F">Reporta y participa</a>
+<a href="#comunidad" style="text-decoration:none;color:#0B2E4F">Nuestra comunidad</a>
+<a href="#emprende" style="text-decoration:none;color:#0B2E4F">Emprende</a>
+<a href="#normas" style="text-decoration:none;color:#0B2E4F">Normas</a>
+<a href="#roles" style="text-decoration:none;color:#0B2E4F">Roles</a>
+</nav>
+<div style="display:flex;gap:10px;align-items:center">
+<button aria-label="Notificaciones" style="width:44px;height:44px;border-radius:22px;border:1px solid #B9E8F2;background:#F0F9FC;display:flex;align-items:center;justify-content:center;cursor:pointer;position:relative"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#247BA0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path></svg><span style="position:absolute;top:8px;right:9px;width:9px;height:9px;border-radius:5px;background:#E8742C;border:2px solid #FFFFFF"></span></button>
+<a href="#registro" style="height:44px;padding:0 20px;border-radius:22px;background:#247BA0;color:#FFFFFF;font-weight:700;font-size:15px;display:flex;align-items:center;text-decoration:none">Ingresar</a>
+</div>
+</div>
+</header>
+
+<section id="inicio" style="background:linear-gradient(180deg,#F0F9FC 0%,#FFFFFF 100%);padding:64px 0 72px">
+<div class="wrap grid2">
+<div style="display:flex;flex-direction:column;gap:22px">
+<span style="align-self:flex-start;background:#B9E8F2;color:#0B3D6B;font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px">Colonia España · San Miguel, El Salvador</span>
+<h1 class="h hero-t" style="margin:0;font-size:54px;line-height:1.08;font-weight:900;color:#0B3D6B;letter-spacing:-1px">Conectados por nuestra comunidad, unidos por nuestro desarrollo</h1>
+<p style="margin:0;font-size:19px;line-height:1.6;color:#2E4A63;max-width:540px">Un espacio digital exclusivo para los habitantes de la Colonia España, donde podrás comunicarte con tus vecinos, reportar problemas, conocer los proyectos de la ADESCO y apoyar los emprendimientos de tu colonia.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap">
+<a href="#registro" style="height:52px;padding:0 26px;border-radius:26px;background:#247BA0;color:#FFFFFF;font-weight:800;font-size:16px;display:flex;align-items:center;text-decoration:none">Registrarme como vecino</a>
+<a href="#reporta" style="height:52px;padding:0 26px;border-radius:26px;background:#FFFFFF;border:2px solid #247BA0;color:#247BA0;font-weight:800;font-size:16px;display:flex;align-items:center;text-decoration:none;box-sizing:border-box">Crear un reporte</a>
+</div>
+<div style="display:flex;gap:10px;flex-wrap:wrap;font-size:14px;font-weight:700;color:#247BA0">
+<span style="background:#FFFFFF;border:1px solid #B9E8F2;padding:8px 12px;border-radius:10px">Reporta y participa</span>
+<span style="background:#FFFFFF;border:1px solid #B9E8F2;padding:8px 12px;border-radius:10px">Nuestra comunidad</span>
+<span style="background:#FFFFFF;border:1px solid #B9E8F2;padding:8px 12px;border-radius:10px">Emprende en tu colonia</span>
+</div>
+</div>
+<div style="display:flex;justify-content:center;align-items:center;position:relative">
+<div style="position:absolute;width:420px;height:420px;max-width:100%;border-radius:50%;background:#B9E8F2;opacity:0.55"></div>
+<img src="assets/mascota.png" alt="Mascota de Colonia Conecta saludando con un celular" style="position:relative;width:100%;max-width:460px;height:auto;mix-blend-mode:multiply">
+</div>
+</div>
+</section>
+
+<section id="problema" style="padding:72px 0;background:#0B3D6B;color:#FFFFFF">
+<div class="wrap" style="display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:760px">
+<span style="font-weight:800;font-size:14px;letter-spacing:1.5px;color:#B9E8F2">EL PROBLEMA QUE QUEREMOS RESOLVER</span>
+<h2 class="h" style="margin:0;font-size:38px;line-height:1.15;font-weight:900">Vecinos cerca, pero desconectados</h2>
+<p style="margin:0;font-size:18px;line-height:1.6;color:#D6EEF6">En la Colonia España los problemas del día a día se comentan en la calle o en grupos de chat que se llenan de mensajes y se pierden. La ADESCO no tiene un canal ordenado para recibir quejas ni para informar, y muchos vecinos no se enteran de reuniones, proyectos o de los negocios que existen a la vuelta de su casa.</p>
+</div>
+<div class="grid4">
+<div style="background:rgba(255,255,255,0.08);border:1px solid rgba(185,232,242,0.35);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:8px"><strong class="h" style="font-size:18px">Reportes que se pierden</strong><span style="font-size:15px;line-height:1.5;color:#D6EEF6">Baches, basura o lámparas apagadas se comentan, pero nadie da seguimiento.</span></div>
+<div style="background:rgba(255,255,255,0.08);border:1px solid rgba(185,232,242,0.35);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:8px"><strong class="h" style="font-size:18px">Información dispersa</strong><span style="font-size:15px;line-height:1.5;color:#D6EEF6">Los avisos de la ADESCO no llegan a todos por igual.</span></div>
+<div style="background:rgba(255,255,255,0.08);border:1px solid rgba(185,232,242,0.35);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:8px"><strong class="h" style="font-size:18px">Poca participación</strong><span style="font-size:15px;line-height:1.5;color:#D6EEF6">Sin espacio para opinar, los vecinos se alejan de las decisiones.</span></div>
+<div style="background:rgba(255,255,255,0.08);border:1px solid rgba(185,232,242,0.35);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:8px"><strong class="h" style="font-size:18px">Emprendedores invisibles</strong><span style="font-size:15px;line-height:1.5;color:#D6EEF6">El comercio local no llega a quien vive a pocas cuadras.</span></div>
+</div>
+</div>
+</section>
+
+<section id="reporta" style="padding:88px 0;background:#FFFFFF">
+<div class="wrap grid2">
+<div style="display:flex;flex-direction:column;gap:18px">
+<span style="font-weight:800;font-size:14px;letter-spacing:1.5px;color:#247BA0">SECCIÓN 1</span>
+<h2 class="h" style="margin:0;font-size:40px;font-weight:900;color:#0B3D6B">Reporta y participa</h2>
+<p class="h" style="margin:0;font-size:20px;font-weight:700;color:#247BA0">«Tu voz ayuda a mejorar nuestra colonia».</p>
+<ul style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.5;color:#2E4A63">
+<li>Registro de vecinos con nombre, teléfono y ubicación para verificar que viven en la Colonia España.</li>
+<li>Botón <strong>Crear reporte</strong> para informar sobre calles dañadas, basura, alumbrado, inseguridad u otros problemas.</li>
+<li>Adjunta fotografías o videos y describe la situación.</li>
+<li>Elige el destinatario: <strong>Solo ADESCO</strong> o <strong>Toda la comunidad</strong>.</li>
+<li>Consulta el estado de tus reportes: recibido, en proceso y solucionado.</li>
+<li>Mapa comunitario para ubicar los problemas reportados.</li>
+</ul>
+</div>
+<div style="background:#F0F9FC;border:1px solid #B9E8F2;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;justify-content:space-between;align-items:center"><strong class="h" style="font-size:18px;color:#0B3D6B">Crear reporte</strong><span style="font-size:13px;font-weight:700;color:#247BA0">Paso 1 de 2</span></div>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700">Tipo de problema
+<select style="height:44px;border-radius:10px;border:1px solid #9FCFE0;padding:0 12px;font-size:15px;background:#FFFFFF;color:#0B2E4F"><option>Alumbrado público</option><option>Calle dañada</option><option>Basura</option><option>Inseguridad</option><option>Otro</option></select></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700">Describe la situación
+<textarea rows="3" placeholder="Ej.: La lámpara del pasaje 3 lleva una semana apagada." style="border-radius:10px;border:1px solid #9FCFE0;padding:10px 12px;font-size:15px;font-family:inherit;resize:none"></textarea></label>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+<button style="height:44px;padding:0 16px;border-radius:10px;border:1px dashed #247BA0;background:#FFFFFF;color:#247BA0;font-weight:700;font-size:14px;cursor:pointer">+ Foto o video</button>
+<button class="dest on">Solo ADESCO</button>
+<button class="dest">Toda la comunidad</button>
+</div>
+<div style="background:#FFFFFF;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px">
+<strong style="font-size:14px">Mis reportes</strong>
+<div style="display:flex;justify-content:space-between;align-items:center;font-size:14px;gap:8px"><span>Basura acumulada · Calle principal</span><span style="background:#DCF3E4;color:#1E6B3A;font-weight:700;padding:4px 10px;border-radius:999px;font-size:12px">Solucionado</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;font-size:14px;gap:8px"><span>Bache · Pasaje 5</span><span style="background:#FFF1D6;color:#8A5300;font-weight:700;padding:4px 10px;border-radius:999px;font-size:12px">En proceso</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;font-size:14px;gap:8px"><span>Lámpara apagada · Pasaje 3</span><span style="background:#B9E8F2;color:#0B3D6B;font-weight:700;padding:4px 10px;border-radius:999px;font-size:12px">Recibido</span></div>
+</div>
+<div style="height:150px;border-radius:14px;background:#DCEFF5;position:relative;overflow:hidden">
+<div style="position:absolute;left:0;right:0;top:60px;height:14px;background:#FFFFFF"></div>
+<div style="position:absolute;top:0;bottom:0;left:38%;width:14px;background:#FFFFFF"></div>
+<div style="position:absolute;top:0;bottom:0;left:76%;width:14px;background:#FFFFFF"></div>
+<span style="position:absolute;left:30%;top:30px;width:18px;height:18px;border-radius:9px;background:#E8742C;border:3px solid #FFFFFF"></span>
+<span style="position:absolute;left:62%;top:92px;width:18px;height:18px;border-radius:9px;background:#247BA0;border:3px solid #FFFFFF"></span>
+<span style="position:absolute;left:85%;top:40px;width:18px;height:18px;border-radius:9px;background:#2E9E5B;border:3px solid #FFFFFF"></span>
+<span style="position:absolute;left:12px;bottom:10px;background:#FFFFFF;font-size:12px;font-weight:700;padding:4px 10px;border-radius:8px">Mapa comunitario</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="comunidad" style="padding:88px 0;background:#F0F9FC">
+<div class="wrap" style="display:flex;flex-direction:column;gap:36px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:720px">
+<span style="font-weight:800;font-size:14px;letter-spacing:1.5px;color:#247BA0">SECCIÓN 2</span>
+<h2 class="h" style="margin:0;font-size:40px;font-weight:900;color:#0B3D6B">Nuestra comunidad</h2>
+<p class="h" style="margin:0;font-size:20px;font-weight:700;color:#247BA0">«Informados, organizados y trabajando juntos».</p>
+</div>
+<div class="grid3">
+<div style="background:#FFFFFF;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;border:1px solid #B9E8F2"><strong class="h" style="font-size:19px;color:#0B3D6B">Comunicados oficiales</strong><span style="font-size:15px;line-height:1.55;color:#2E4A63">Avisos de la ADESCO publicados en un solo lugar, para que nadie se quede sin saber.</span></div>
+<div style="background:#FFFFFF;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;border:1px solid #B9E8F2"><strong class="h" style="font-size:19px;color:#0B3D6B">Proyectos y actividades</strong><span style="font-size:15px;line-height:1.55;color:#2E4A63">Mejoras de la colonia con sus avances, fotografías y resultados.</span></div>
+<div style="background:#FFFFFF;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;border:1px solid #B9E8F2"><strong class="h" style="font-size:19px;color:#0B3D6B">Calendario comunitario</strong><span style="font-size:15px;line-height:1.55;color:#2E4A63">Reuniones, jornadas de limpieza y eventos con fecha y lugar.</span></div>
+<div style="background:#FFFFFF;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;border:1px solid #B9E8F2"><strong class="h" style="font-size:19px;color:#0B3D6B">Encuestas vecinales</strong><span style="font-size:15px;line-height:1.55;color:#2E4A63">La ADESCO consulta la opinión de los vecinos antes de decidir.</span></div>
+<div style="background:#FFFFFF;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;border:1px solid #B9E8F2"><strong class="h" style="font-size:19px;color:#0B3D6B">Avisos y alertas</strong><span style="font-size:15px;line-height:1.55;color:#2E4A63">Cortes de agua, emergencias y alertas importantes para todos.</span></div>
+<div style="background:#247BA0;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:12px;color:#FFFFFF">
+<strong class="h" style="font-size:19px">Próxima actividad</strong>
+<div style="display:flex;gap:14px;align-items:center"><div style="background:#FFFFFF;color:#0B3D6B;border-radius:12px;width:58px;padding:8px 0;text-align:center;flex-shrink:0"><div style="font-size:12px;font-weight:700">[MES]</div><div class="h" style="font-size:24px;font-weight:900">[DÍA]</div></div><span style="font-size:15px;line-height:1.45">Jornada de limpieza comunitaria · Cancha de la colonia</span></div>
+<a href="#comunidad" style="color:#FFFFFF;font-weight:700;font-size:14px">Ver calendario completo →</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="emprende" style="padding:88px 0;background:#FFFFFF">
+<div class="wrap" style="display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:640px">
+<span style="font-weight:800;font-size:14px;letter-spacing:1.5px;color:#247BA0">SECCIÓN 3</span>
+<h2 class="h" style="margin:0;font-size:40px;font-weight:900;color:#0B3D6B">Emprende en tu colonia</h2>
+<p class="h" style="margin:0;font-size:20px;font-weight:700;color:#247BA0">«Compra local, apoya a tus vecinos».</p>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#2E4A63">Emprendedores registrados de la Colonia España con su catálogo, fotos, precios, promociones, ubicación y contacto directo por WhatsApp.</p>
+</div>
+<a href="#registro" style="height:48px;padding:0 22px;border-radius:24px;background:#39BFD3;color:#0B2E4F;font-weight:800;font-size:15px;display:flex;align-items:center;text-decoration:none">Registrar mi emprendimiento</a>
+</div>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+<button class="chip on" data-f="Todos">Todos</button>
+<button class="chip" data-f="Alimentos">Alimentos</button>
+<button class="chip" data-f="Ropa">Ropa</button>
+<button class="chip" data-f="Belleza">Belleza</button>
+<button class="chip" data-f="Tecnología">Tecnología</button>
+<button class="chip" data-f="Servicios">Servicios</button>
+</div>
+<div class="grid4">
+
+<div data-cat="Alimentos" class="shop" style="border:1px solid #B9E8F2;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;background:#FFFFFF">
+<div style="height:130px;background:#B9E8F2;display:flex;align-items:center;justify-content:center;color:#247BA0;font-size:13px;font-weight:700">[FOTO DEL PRODUCTO]</div>
+<div style="padding:16px;display:flex;flex-direction:column;gap:8px">
+<span style="align-self:flex-start;font-size:12px;font-weight:700;color:#247BA0;background:#F0F9FC;padding:4px 10px;border-radius:999px">Alimentos</span>
+<strong class="h" style="font-size:17px;color:#0B3D6B">Pupusería del pasaje</strong>
+<span style="font-size:14px;color:#2E4A63">Pasaje [N.º] · [PRECIO]</span>
+<a href="#emprende" style="margin-top:4px;height:44px;border-radius:12px;background:#E3F6EA;color:#1E6B3A;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;text-decoration:none">Escribir por WhatsApp</a>
+</div>
+</div>
+
+<div data-cat="Belleza" class="shop" style="border:1px solid #B9E8F2;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;background:#FFFFFF">
+<div style="height:130px;background:#B9E8F2;display:flex;align-items:center;justify-content:center;color:#247BA0;font-size:13px;font-weight:700">[FOTO DEL PRODUCTO]</div>
+<div style="padding:16px;display:flex;flex-direction:column;gap:8px">
+<span style="align-self:flex-start;font-size:12px;font-weight:700;color:#247BA0;background:#F0F9FC;padding:4px 10px;border-radius:999px">Belleza</span>
+<strong class="h" style="font-size:17px;color:#0B3D6B">Salón de belleza</strong>
+<span style="font-size:14px;color:#2E4A63">Calle principal · [PRECIO]</span>
+<a href="#emprende" style="margin-top:4px;height:44px;border-radius:12px;background:#E3F6EA;color:#1E6B3A;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;text-decoration:none">Escribir por WhatsApp</a>
+</div>
+</div>
+
+<div data-cat="Tecnología" class="shop" style="border:1px solid #B9E8F2;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;background:#FFFFFF">
+<div style="height:130px;background:#B9E8F2;display:flex;align-items:center;justify-content:center;color:#247BA0;font-size:13px;font-weight:700">[FOTO DEL PRODUCTO]</div>
+<div style="padding:16px;display:flex;flex-direction:column;gap:8px">
+<span style="align-self:flex-start;font-size:12px;font-weight:700;color:#247BA0;background:#F0F9FC;padding:4px 10px;border-radius:999px">Tecnología</span>
+<strong class="h" style="font-size:17px;color:#0B3D6B">Reparación de celulares</strong>
+<span style="font-size:14px;color:#2E4A63">Pasaje [N.º] · [PRECIO]</span>
+<a href="#emprende" style="margin-top:4px;height:44px;border-radius:12px;background:#E3F6EA;color:#1E6B3A;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;text-decoration:none">Escribir por WhatsApp</a>
+</div>
+</div>
+
+<div data-cat="Ropa" class="shop" style="border:1px solid #B9E8F2;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;background:#FFFFFF">
+<div style="height:130px;background:#B9E8F2;display:flex;align-items:center;justify-content:center;color:#247BA0;font-size:13px;font-weight:700">[FOTO DEL PRODUCTO]</div>
+<div style="padding:16px;display:flex;flex-direction:column;gap:8px">
+<span style="align-self:flex-start;font-size:12px;font-weight:700;color:#247BA0;background:#F0F9FC;padding:4px 10px;border-radius:999px">Ropa</span>
+<strong class="h" style="font-size:17px;color:#0B3D6B">Ropa y accesorios</strong>
+<span style="font-size:14px;color:#2E4A63">Pasaje [N.º] · [PRECIO]</span>
+<a href="#emprende" style="margin-top:4px;height:44px;border-radius:12px;background:#E3F6EA;color:#1E6B3A;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;text-decoration:none">Escribir por WhatsApp</a>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="usuarios" style="padding:88px 0;background:#F0F9FC">
+<div class="wrap" style="display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:720px">
+<span style="font-weight:800;font-size:14px;letter-spacing:1.5px;color:#247BA0">¿PARA QUIÉN ES?</span>
+<h2 class="h" style="margin:0;font-size:38px;font-weight:900;color:#0B3D6B">Grupos de usuarios</h2>
+</div>
+<div class="grid4">
+<div style="background:#FFFFFF;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:8px"><strong class="h" style="font-size:18px;color:#0B3D6B">Vecinos residentes</strong><span style="font-size:15px;line-height:1.5;color:#2E4A63">Familias, jóvenes y adultos mayores que viven en la colonia y quieren informarse, reportar y participar.</span></div>
+<div style="background:#FFFFFF;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:8px"><strong class="h" style="font-size:18px;color:#0B3D6B">Directiva de la ADESCO</strong><span style="font-size:15px;line-height:1.5;color:#2E4A63">Institución que organiza la colonia: atiende reportes, publica comunicados y dirige proyectos.</span></div>
+<div style="background:#FFFFFF;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:8px"><strong class="h" style="font-size:18px;color:#0B3D6B">Emprendedores locales</strong><span style="font-size:15px;line-height:1.5;color:#2E4A63">Vecinos con negocios de comida, ropa, belleza, tecnología o servicios.</span></div>
+<div style="background:#FFFFFF;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:8px"><strong class="h" style="font-size:18px;color:#0B3D6B">Comités y voluntarios</strong><span style="font-size:15px;line-height:1.5;color:#2E4A63">Grupos de apoyo, como limpieza, deportes o seguridad, que ayudan a moderar y organizar.</span></div>
+</div>
+</div>
+</section>
+
+<section id="normas" style="padding:88px 0;background:#FFFFFF">
+<div class="wrap grid2" style="align-items:start">
+<div style="display:flex;flex-direction:column;gap:16px">
+<span style="font-weight:800;font-size:14px;letter-spacing:1.5px;color:#247BA0">CONVIVENCIA DIGITAL</span>
+<h2 class="h" style="margin:0;font-size:38px;font-weight:900;color:#0B3D6B">Normas de uso</h2>
+<p style="margin:0;font-size:17px;line-height:1.6;color:#2E4A63">Como toda institución social, Colonia Conecta funciona con reglas claras. Al registrarse, cada vecino acepta estas normas.</p>
+<img src="assets/logo.png" alt="Logotipo Colonia Conecta, mejor comunidad" style="width:260px;height:auto;mix-blend-mode:multiply;margin-top:8px">
+</div>
+<ol style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px">
+<li style="display:flex;gap:14px;background:#F0F9FC;border-radius:14px;padding:16px"><strong class="h" style="color:#247BA0;font-size:18px;width:24px;flex-shrink:0">1</strong><span style="font-size:15px;line-height:1.5">Solo pueden registrarse habitantes verificados de la Colonia España, con datos reales.</span></li>
+<li style="display:flex;gap:14px;background:#F0F9FC;border-radius:14px;padding:16px"><strong class="h" style="color:#247BA0;font-size:18px;width:24px;flex-shrink:0">2</strong><span style="font-size:15px;line-height:1.5">Trato respetuoso: no se permiten insultos, burlas, amenazas ni discriminación.</span></li>
+<li style="display:flex;gap:14px;background:#F0F9FC;border-radius:14px;padding:16px"><strong class="h" style="color:#247BA0;font-size:18px;width:24px;flex-shrink:0">3</strong><span style="font-size:15px;line-height:1.5">Los reportes deben ser verídicos, con descripción clara y, si es posible, fotografía.</span></li>
+<li style="display:flex;gap:14px;background:#F0F9FC;border-radius:14px;padding:16px"><strong class="h" style="color:#247BA0;font-size:18px;width:24px;flex-shrink:0">4</strong><span style="font-size:15px;line-height:1.5">Se protege la privacidad: no publicar datos personales, rostros ni placas de otros sin permiso.</span></li>
+<li style="display:flex;gap:14px;background:#F0F9FC;border-radius:14px;padding:16px"><strong class="h" style="color:#247BA0;font-size:18px;width:24px;flex-shrink:0">5</strong><span style="font-size:15px;line-height:1.5">Nada de noticias falsas, cadenas ni propaganda política o religiosa.</span></li>
+<li style="display:flex;gap:14px;background:#F0F9FC;border-radius:14px;padding:16px"><strong class="h" style="color:#247BA0;font-size:18px;width:24px;flex-shrink:0">6</strong><span style="font-size:15px;line-height:1.5">Las publicaciones comerciales van solo en «Emprende en tu colonia».</span></li>
+<li style="display:flex;gap:14px;background:#F0F9FC;border-radius:14px;padding:16px"><strong class="h" style="color:#247BA0;font-size:18px;width:24px;flex-shrink:0">7</strong><span style="font-size:15px;line-height:1.5">Faltas: primero advertencia, luego suspensión temporal y, si se repite, baja de la plataforma.</span></li>
+</ol>
+</div>
+</section>
+
+<section id="roles" style="padding:88px 0;background:#0B3D6B;color:#FFFFFF">
+<div class="wrap" style="display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:720px">
+<span style="font-weight:800;font-size:14px;letter-spacing:1.5px;color:#B9E8F2">ORGANIZACIÓN</span>
+<h2 class="h" style="margin:0;font-size:38px;font-weight:900">Roles y permisos</h2>
+<p style="margin:0;font-size:17px;line-height:1.6;color:#D6EEF6">Cada persona cumple un rol con responsabilidades claras, igual que en la vida de la colonia.</p>
+</div>
+<div class="grid4">
+<div style="background:#FFFFFF;color:#0B2E4F;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;border-top:6px solid #247BA0"><strong class="h" style="font-size:20px;color:#0B3D6B">Administrador</strong><span style="font-size:13px;font-weight:700;color:#247BA0">Directiva de la ADESCO</span><ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.5;display:flex;flex-direction:column;gap:6px"><li>Verifica y aprueba vecinos.</li><li>Publica comunicados, proyectos y encuestas.</li><li>Cambia el estado de los reportes.</li><li>Asigna roles y gestiona el panel privado.</li></ul></div>
+<div style="background:#FFFFFF;color:#0B2E4F;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;border-top:6px solid #39BFD3"><strong class="h" style="font-size:20px;color:#0B3D6B">Moderador</strong><span style="font-size:13px;font-weight:700;color:#247BA0">Voluntarios de comités</span><ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.5;display:flex;flex-direction:column;gap:6px"><li>Revisa reportes y publicaciones.</li><li>Oculta contenido que rompe las normas.</li><li>Da advertencias a usuarios.</li><li>Aprueba anuncios de emprendedores.</li></ul></div>
+<div style="background:#FFFFFF;color:#0B2E4F;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;border-top:6px solid #72C9E8"><strong class="h" style="font-size:20px;color:#0B3D6B">Usuario</strong><span style="font-size:13px;font-weight:700;color:#247BA0">Vecinos y emprendedores</span><ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.5;display:flex;flex-direction:column;gap:6px"><li>Crea y sigue sus reportes.</li><li>Lee avisos, vota en encuestas y asiste a actividades.</li><li>Publica su negocio en el catálogo.</li><li>Gestiona su perfil y notificaciones.</li></ul></div>
+<div style="background:#FFFFFF;color:#0B2E4F;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;border-top:6px solid #B9E8F2"><strong class="h" style="font-size:20px;color:#0B3D6B">Supervisor</strong><span style="font-size:13px;font-weight:700;color:#247BA0">Contraloría o asamblea</span><ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.5;display:flex;flex-direction:column;gap:6px"><li>Consulta reportes y su tiempo de respuesta.</li><li>Revisa el avance de los proyectos.</li><li>Vigila que se cumplan las normas.</li><li>Solo lectura: no edita contenido.</li></ul></div>
+</div>
+</div>
+</section>
+
+<section id="convivencia" style="padding:88px 0;background:#FFFFFF">
+<div class="wrap" style="display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:760px">
+<span style="font-weight:800;font-size:14px;letter-spacing:1.5px;color:#247BA0">IMPACTO SOCIAL</span>
+<h2 class="h" style="margin:0;font-size:38px;font-weight:900;color:#0B3D6B">¿Cómo mejora la convivencia?</h2>
+</div>
+<div class="grid4">
+<div style="display:flex;flex-direction:column;gap:10px"><div style="width:48px;height:48px;border-radius:14px;background:#B9E8F2;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0B3D6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg></div><strong class="h" style="font-size:18px;color:#0B3D6B">Comunicación ordenada</strong><span style="font-size:15px;line-height:1.55;color:#2E4A63">Los conflictos se canalizan por reportes y no por discusiones en la calle o en chats.</span></div>
+<div style="display:flex;flex-direction:column;gap:10px"><div style="width:48px;height:48px;border-radius:14px;background:#B9E8F2;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0B3D6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"></path><circle cx="12" cy="12" r="3"></circle></svg></div><strong class="h" style="font-size:18px;color:#0B3D6B">Transparencia</strong><span style="font-size:15px;line-height:1.55;color:#2E4A63">Todos ven el estado de los reportes y el avance de los proyectos, lo que genera confianza en la ADESCO.</span></div>
+<div style="display:flex;flex-direction:column;gap:10px"><div style="width:48px;height:48px;border-radius:14px;background:#B9E8F2;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0B3D6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></div><strong class="h" style="font-size:18px;color:#0B3D6B">Participación</strong><span style="font-size:15px;line-height:1.55;color:#2E4A63">Las encuestas y el calendario invitan a cada vecino a opinar y a sumarse a las actividades.</span></div>
+<div style="display:flex;flex-direction:column;gap:10px"><div style="width:48px;height:48px;border-radius:14px;background:#B9E8F2;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0B3D6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l1-5h16l1 5"></path><path d="M4 9v11h16V9"></path><path d="M9 20v-6h6v6"></path></svg></div><strong class="h" style="font-size:18px;color:#0B3D6B">Economía solidaria</strong><span style="font-size:15px;line-height:1.55;color:#2E4A63">Comprar al vecino fortalece los lazos y deja el dinero dentro de la colonia.</span></div>
+</div>
+</div>
+</section>
+
+<section id="registro" style="padding:0 0 88px;background:#FFFFFF">
+<div class="wrap">
+<div style="background:#247BA0;border-radius:32px;padding:48px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between;color:#FFFFFF">
+<div style="display:flex;flex-direction:column;gap:12px;flex:1 1 420px">
+<h2 class="h" style="margin:0;font-size:36px;font-weight:900">Únete a Colonia Conecta</h2>
+<p style="margin:0;font-size:17px;line-height:1.6;color:#E6F6FB">Crea tu perfil de vecino, verifica tu dirección y recibe notificaciones sobre tus reportes, proyectos, reuniones y respuestas de la ADESCO.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px;flex:1 1 320px;background:#FFFFFF;border-radius:20px;padding:20px;color:#0B2E4F">
+<label style="display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:700">Nombre completo<input type="text" style="height:44px;border-radius:10px;border:1px solid #9FCFE0;padding:0 12px;font-size:15px"></label>
+<label style="display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:700">Teléfono<input type="tel" style="height:44px;border-radius:10px;border:1px solid #9FCFE0;padding:0 12px;font-size:15px"></label>
+<label style="display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:700">Pasaje / número de casa<input type="text" style="height:44px;border-radius:10px;border:1px solid #9FCFE0;padding:0 12px;font-size:15px"></label>
+<button id="enviar" style="height:48px;border-radius:12px;border:none;background:#0B3D6B;color:#FFFFFF;font-weight:800;font-size:15px;cursor:pointer;margin-top:4px">Solicitar verificación</button>
+</div>
+</div>
+</div>
+</section>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<footer style="background:#F0F9FC;border-top:1px solid #B9E8F2;padding:40px 0">
+<div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap">
+<div style="display:flex;align-items:center;gap:12px">
+<img src="assets/emblema.png" alt="" style="width:56px;height:56px;object-fit:contain;mix-blend-mode:multiply">
+<div style="display:flex;flex-direction:column;gap:2px"><strong class="h" style="font-size:18px;color:#0B3D6B">Colonia Conecta</strong><span style="font-size:14px;color:#2E4A63">Plataforma digital de participación y desarrollo comunitario · Colonia España, San Miguel</span></div>
+</div>
+<div style="display:flex;gap:20px;font-size:14px;font-weight:700;flex-wrap:wrap">
+<a href="#normas">Normas de uso</a>
+<a href="#registro">Mi perfil</a>
+<a href="#roles">Acceso administrativo ADESCO</a>
+</div>
+</div>
+</footer>
+
+</div>
+<script>
+const chips=document.querySelectorAll('.chip');
+chips.forEach(c=>c.addEventListener('click',()=>{chips.forEach(x=>x.classList.remove('on'));c.classList.add('on');document.querySelectorAll('.shop').forEach(s=>{s.style.display=(c.dataset.f==='Todos'||s.dataset.cat===c.dataset.f)?'':'none'})}));
+const dests=document.querySelectorAll('.dest');
+dests.forEach(d=>d.addEventListener('click',()=>{dests.forEach(x=>x.classList.remove('on'));d.classList.add('on')}));
+const toast=document.getElementById('toast');
+function aviso(t){toast.textContent=t;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),3000)}
+document.getElementById('enviar').addEventListener('click',()=>aviso('Solicitud enviada. La ADESCO verificará tus datos.'));
+</script>
+</body>
+</html>
